@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blacky Low-Poly"
+  short_description: "Karakter Blender bergaya PS1 dan PS2 dari arsip Rika"
+  default_prompt: "Gunakan $blacky-low-poly untuk merevisi karakter di Blender dengan referensi Rika yang sesuai."
